@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form th:action="@{/borrow}" th:object="${borrowForm}" method="post">
+    <input type="text" th:field="*{fullName}" />
+    <p th:errors="*{fullName}"></p>
+
+    <input type="text" th:field="*{studentCode}" />
+    <p th:errors="*{studentCode}"></p>
+
+    <input type="email" th:field="*{email}" />
+    <p th:errors="*{email}"></p>
+
+    <input type="number" th:field="*{quantity}" />
+    <p th:errors="*{quantity}"></p>
+
+    <input type="date" th:field="*{startDate}" />
+    <p th:errors="*{startDate}"></p>
+
+    <input type="date" th:field="*{endDate}" />
+    <p th:errors="*{endDate}"></p>
+
+    <textarea th:field="*{reason}"></textarea>
+    <p th:errors="*{reason}"></p>
+
+    <button type="submit">Đăng ký</button>
+</form>
+</body>
+</html>
